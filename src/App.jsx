@@ -4,7 +4,6 @@ import GamesScreen from './components/GamesScreen';
 import LiveScreen from './components/LiveScreen';
 import StatsScreen from './components/StatsScreen';
 import RosterScreen from './components/RosterScreen';
-import { getGames } from './storage';
 
 export default function App() {
   const [tab, setTab] = useState('games');
